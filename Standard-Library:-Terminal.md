@@ -1,4 +1,4 @@
-`_hr`: Horizontal Rule
+`term_hr`: Horizontal Rule
 ----------------------
 Prints a line of up to 80 characters to the terminal.
 
